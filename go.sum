@@ -110,8 +110,6 @@ go.opentelemetry.io/collector/config/configtls v1.72.0 h1:K9pCPNW5vS07zJhI9jY3fO
 go.opentelemetry.io/collector/config/configtls v1.72.0/go.mod h1:QKzh1QlQhjfy20ay3RoefmL7GUf/I6OQdVOKaouU/kY=
 go.opentelemetry.io/collector/confmap v1.72.0 h1:71rprTIzMklezSGMKl9VY3tuwEXVBCTbDcfiYcPG3jA=
 go.opentelemetry.io/collector/confmap v1.72.0/go.mod h1:YlxLXlOlezglhVUoAkXMZuXMvtVCmE/f8XFFf2KK+WA=
-go.opentelemetry.io/collector/confmap/xconfmap v0.166.0 h1:Y2VdZctiZ4NhmS83zHf9DVEek+F/wpeeO0mC7ANc0Es=
-go.opentelemetry.io/collector/confmap/xconfmap v0.166.0/go.mod h1:krWcdlCZrv43YWL/qYKW2VLKLuBmMlZLkBIK1S097K4=
 go.opentelemetry.io/collector/consumer v1.72.0 h1:ZveAZqLNQmX31dupyvHDbU2l39yL+Wrx57mNsv4pLuM=
 go.opentelemetry.io/collector/consumer v1.72.0/go.mod h1:s3rqgdlCzp1C/R6kdIhYkbHQFrhLJzlnnewfaPQVEN8=
 go.opentelemetry.io/collector/consumer/consumererror v0.166.0 h1:ER2+dFmTHXNrbS6uCOfqOmRvjxUfcwtx1AR1y/m1O0g=
